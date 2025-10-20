@@ -1,0 +1,6 @@
+@apiPeli_HostAddress = http://localhost:5086
+
+GET {{apiPeli_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
